@@ -142,6 +142,8 @@ Remove-Item "$env:USERPROFILE\.agents\skills\cli-hub-meta-skill" -Recurse -Force
 
 ## 归属
 
+这是一个独立集成项目，不是 CLI-Anything 官方发行版。本仓库的原创安装脚本、试玩台生成器、自检脚本和文档采用 [Apache-2.0](LICENSE)。上游快照、第三方工具及其许可归属保持不变。
+
 - 目录内容、CLI 实现、注册表：**HKUDS/CLI-Anything**，Apache-2.0（见 `LICENSE-upstream`）。
 - 本仓库只含：安装脚本、注册表快照、试玩台生成器与静态页、安装记录。无上游源码改动。
 - Public CLI 条目归各自软件所有者，CLI-Hub 只做发现与安装编排。
